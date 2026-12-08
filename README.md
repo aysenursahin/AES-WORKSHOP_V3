@@ -111,7 +111,7 @@ Sondaki kontrol listesinde her satır `[OK]` olmalı; özellikle **npm registry 
 
 1. **Claude Desktop** ve **Cursor**'u kurun: [claude.ai/download](https://claude.ai/download), [cursor.com/download](https://cursor.com/download). Cursor için **User Setup, x64** sürümü. İkisini de `aes-user` ile kurun.
 2. Uygulamaları (Chrome, VS Code, Cursor, Claude Desktop) bir kez açıp ilk açılış ekranlarını kapatın. Giriş ekranı çıkarsa **giriş yapmayın** (aşağıdaki uyarıya bakın).
-3. **Chrome'a 3–4 popüler extension kurun.** Lab rehberi Bölüm 2'de kullanılan **Hulu Ad Skipper | Ad Blocker [QVI]** ve **Checker Plus for Gmail**'i kurmayın.
+3. **Chrome'a 3–4 popüler extension kurun.** Lab rehberi Bölüm 2'de kullanılan **Noise Cancelling App** ve **Checker Plus for Gmail**'i kurmayın.
 4. Chrome'u kapatıp açın ve `https://marketplace.visualstudio.com/koi` adresinde **You Are Routing Through Koi!** sayfasının açıldığını kontrol edin.
 5. Makineyi yeniden başlatın.
 

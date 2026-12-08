@@ -278,7 +278,7 @@ EXTRA = {
         "Agentic AI > AIDR: agent oturumları ve aktiviteleri": "Agentic AI > AIDR: сессии и действия агентов",
         "Agentic AI > MCP Servers: @modelcontextprotocol/server-filesystem ve supply chain graph": "Agentic AI > MCP Servers: @modelcontextprotocol/server-filesystem и supply chain graph",
         "Chrome Web Store: Checker Plus for Gmail sayfasında Request Approval butonu": "Chrome Web Store: кнопка Request Approval на странице Checker Plus for Gmail",
-        "Chrome Web Store: Hulu Ad Skipper | Ad Blocker [QVI] sayfasında Request Approval butonu": "Chrome Web Store: кнопка Request Approval на странице Hulu Ad Skipper | Ad Blocker [QVI]",
+        "Chrome Web Store: Noise Cancelling App sayfasında Request Approval butonu": "Chrome Web Store: кнопка Request Approval на странице Noise Cancelling App",
         "Endpoints > AES-USER01 > Inventory: öğeler risk level'a göre": "Endpoints > AES-USER01 > Inventory: элементы по risk level",
         "Governance > Policies > AI Runtime: New policy penceresi": "Governance > Policies > AI Runtime: окно New policy",
         "Governance > Remediation: Review sekmesi ve Remediate butonu": "Governance > Remediation: вкладка Review и кнопка Remediate",
