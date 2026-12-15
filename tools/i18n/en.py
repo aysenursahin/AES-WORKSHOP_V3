@@ -59,7 +59,6 @@ T = {
 72: soc + "Go back to the Webmail tab. Click the link in the verification email from AES and wait for the console to open.",
 73: "After you sign in, the <strong>Dashboard</strong> opens. It summarizes the environment: detected malware, open remediations and approval requests, total items and endpoints, item type and platform distribution, risk levels, and items that AES blocked automatically.",
 74: soc + "Find your machine in the endpoint list by its hostname.",
-75: soc + "Check that your machine is assigned to your own group (e.g. <code>AES-USER01</code>). The policies you create during the workshop apply only to this group and do not affect other participants.",
 76: note + "Each participant has a different workshop email address; use only the one assigned to you. If the verification email does not arrive within a few minutes, check the spam folder in webmail.",
 77: '0.3 Network Routing',
 78: 'Traffic to marketplaces such as the Chrome Web Store and VS Code Marketplace is routed to the AES proxy with a PAC file. For the proxy to inspect this traffic, the machine must trust the AES Root CA certificate. The certificate and PAC settings are already configured on the lab machines; you do not need to change anything in this section.',
