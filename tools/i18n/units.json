@@ -952,7 +952,7 @@
 {
 "id": 190,
 "tag": "li",
-"html": "<span class=\"role role-soc\">SOC ADMIN</span> <strong>Agentic AI → MCP Servers</strong> sayfasında <code>@modelcontextprotocol/server-filesystem</code> server'ını açın. <strong>Supply chain graph</strong>'ta server'ın hangi uygulamalara (Claude, Cursor) bağlı olduğunu ve kaç endpoint'te kurulu olduğunu, <strong>MCP Components</strong> sekmesinde hangi klasöre eriştiğini inceleyin."
+"html": "<span class=\"role role-soc\">SOC ADMIN</span> <strong>Agentic AI → MCP Servers</strong> sayfasında <code>@modelcontextprotocol/server-filesystem</code> server'ını açın. <strong>Supply chain graph</strong>'ta server'ın hangi uygulamalara (Claude, Cursor) bağlı olduğunu ve kaç endpoint'te kurulu olduğunu inceleyin."
 },
 {
 "id": 191,
