@@ -1257,7 +1257,7 @@
 {
 "id": 251,
 "tag": "li",
-"html": "<span class=\"role role-soc\">SOC ADMIN</span> <strong>Global lists</strong> sekmesini açın. <strong>Blocklist</strong>'te Bölüm 2.2'de engellenen <strong>Checker Plus for Gmail</strong>'i (Chrome Web Store) ve Bölüm 3'te engellenen <code>buttoncontent</code> paketini (npm) bulun."
+"html": "<span class=\"role role-soc\">SOC ADMIN</span> <strong>Global lists</strong> sekmesini açın. <strong>Blocklist</strong>'te Bölüm 2.2'de engellenen <strong>Checker Plus for Gmail</strong>'i (Chrome Web Store) ve Bölüm 3'te engellenen <code>firebase-tools</code> paketini (npm) bulun."
 },
 {
 "id": 252,

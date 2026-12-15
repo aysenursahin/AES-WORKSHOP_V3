@@ -442,7 +442,7 @@ $checks = [ordered]@{
     "Claude Desktop MCP config" = (Test-Path (Join-Path $env:APPDATA "Claude\claude_desktop_config.json"))
     "Cursor MCP config"         = (Test-Path (Join-Path $WebProject ".cursor\mcp.json"))
     "Skill dosyasi"             = (Test-Path (Join-Path $env:USERPROFILE ".claude\skills\proje-ozeti\SKILL.md"))
-    "buttoncontent KURULU DEGIL" = -not (Test-Path (Join-Path $WebProject "node_modules\buttoncontent"))
+    "firebase-tools KURULU DEGIL" = -not (Test-Path (Join-Path $WebProject "node_modules\firebase-tools"))
     "Chrome favorileri (AES Workshop)" = ("$((Get-ItemProperty 'HKLM:\SOFTWARE\Policies\Google\Chrome' -ErrorAction SilentlyContinue).ManagedBookmarks)" -like "*AES Lab Rehberi*")
 }
 if ($NpmGatewayUrl) {

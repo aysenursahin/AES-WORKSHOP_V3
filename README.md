@@ -39,7 +39,7 @@ Katılımcılara dağıtılan rehber iki biçimde:
 
 **AES (Koi) tenant'ı**
 - Code package prevention açık olmalı (Koi irtibat kişisi açar)
-- npm global block list'te `buttoncontent` paketi (lab rehberi Bölüm 3); eklendikten sonra yayılması 60 dakikaya kadar sürebilir
+- npm global block list'te `firebase-tools` paketi (lab rehberi Bölüm 3); eklendikten sonra yayılması 60 dakikaya kadar sürebilir
 - Deployment Portal'dan:
   - Windows kurulum komutu: **Manual → Windows → Installed → Script Package**
   - npm ve PyPI gateway adresleri: `https://koi-npmjs-<customer_subdomain>.gateway.koi.security`, `https://koi-pypi-<customer_subdomain>.gateway.koi.security`
