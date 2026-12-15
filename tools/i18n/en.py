@@ -188,7 +188,7 @@ T = {
 248: "6.2 Marketplace Modes and Global Lists",
 249: soc + "Go to <strong>Governance → Policies → App Control</strong> in the left menu. At the top of the page are the <strong>Marketplaces mode</strong>, <strong>Policies</strong> and <strong>Global lists</strong> tabs.",
 250: soc + "On the <strong>Marketplaces mode</strong> tab, find the <strong>block by default</strong> setting for marketplaces. When this mode is on, only allowed items can be installed from that marketplace.",
-251: soc + "Open the <strong>Global lists</strong> tab. In the <strong>Blocklist</strong>, find <strong>Checker Plus for Gmail</strong> (Chrome Web Store), blocked in Section 2.2, and the <code>buttoncontent</code> package (npm), blocked in Section 3.",
+251: soc + "Open the <strong>Global lists</strong> tab. In the <strong>Blocklist</strong>, find <strong>Checker Plus for Gmail</strong> (Chrome Web Store), blocked in Section 2.2, and the <code>firebase-tools</code> package (npm), blocked in Section 3.",
 252: note + "Global lists are applied before custom policies. To block an item across the whole organization you add it to the <strong>Blocklist</strong>; to always allow it, you add it to the <strong>Allowlist</strong>.",
 253: "6.3 Custom Policy and Impact Check",
 255: "App Control policies determine which items <strong>can be installed</strong>. AI Runtime policies determine <strong>what an installed AI coding agent can do</strong> while it runs: which skills and MCP tools it can use, and which actions require the user's approval.",
@@ -288,7 +288,7 @@ EXTRA = {
         "Route network traffic: PAC file URL ve Manual yöntemi": "Route network traffic: PAC file URL and Manual method",
         "Route network traffic: Verify, doğrulama sayfası": "Route network traffic: Verify, verification page",
         "Settings > Deployment: Network Routing kartı ve Update Deployment": "Settings > Deployment: Network Routing card and Update Deployment",
-        "npm install buttoncontent: 403 Blocklist hatası ve Request Approval bağlantısı": "npm install buttoncontent: 403 Blocklist error and Request Approval link",
+        "npm install firebase-tools: 403 Blocklist hatası ve Request Approval bağlantısı": "npm install firebase-tools: 403 Blocklist error and Request Approval link",
         "npm install chalk: paket sorunsuz kurulur": "npm install chalk: the package installs without issues",
     },
 }

@@ -16,10 +16,10 @@ cd C:\Projeler\bogazici-web
 npm install chalk
 
 [Bölüm 3] Policy ile engellenmiş paketi kurmayı dene
-npm install buttoncontent
+npm install firebase-tools
 
 [Bölüm 3] Paketin diske inmediğini kontrol et (sonuç: False)
-Test-Path .\node_modules\buttoncontent
+Test-Path .\node_modules\firebase-tools
 
 
 [Bölüm 7] Kurulu VS Code extension'larını listele
